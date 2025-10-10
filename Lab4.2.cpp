@@ -23,7 +23,7 @@ int main()
 			if (x > 3)
 				B = 7 - sqrt(2.0) * pow(x, 3);
 			else
-				B = 2 * exp(x / 4.0 - 1);
+				B = 2 * exp(x / 4.0) - 1;
 		y = A - B;
 		cout << "|" << setw(7) << setprecision(2) << x
 			<< " |" << setw(10) << setprecision(3) << y
